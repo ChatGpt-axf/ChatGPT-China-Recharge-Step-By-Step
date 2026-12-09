@@ -8,7 +8,7 @@
 
 **爱续费入口：**
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ## 一、充值前先准备什么？
 
@@ -28,7 +28,7 @@
 
 打开：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 进入网站后，查看当前提供的 ChatGPT 相关商品。
 
@@ -213,7 +213,7 @@ ChatGPT Plus / Pro 与 OpenAI API 属于不同的计费体系。Plus 订阅并�
 
 充值入口：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ## 总结
 
@@ -225,6 +225,6 @@ ChatGPT Plus / Pro 与 OpenAI API 属于不同的计费体系。Plus 订阅并�
 
 国内 ChatGPT 自助开通入口：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、支付方式、开通条件、处理时间及售后规则，请以网站实时页面说明为准。
